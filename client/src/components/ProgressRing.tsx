@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
 interface ProgressRingProps {
   percentage: number;
@@ -42,7 +42,7 @@ export function ProgressRing({
           width={size}
           height={size}
           className="absolute inset-0"
-          style={{ transform: 'rotate(-90deg)' }}
+          style={{ transform: "rotate(-90deg)" }}
         >
           <circle
             cx={size / 2}
@@ -65,10 +65,16 @@ export function ProgressRing({
             strokeDashoffset={offset}
             strokeLinecap="round"
             className="transition-all duration-300"
-            style={{ transitionProperty: 'stroke-dashoffset' }}
+            style={{ transitionProperty: "stroke-dashoffset" }}
           />
           <defs>
-            <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <linearGradient
+              id="progressGradient"
+              x1="0%"
+              y1="0%"
+              x2="100%"
+              y2="100%"
+            >
               <stop offset="0%" stopColor="#1e3a5f" />
               <stop offset="100%" stopColor="#0d9488" />
             </linearGradient>
@@ -77,7 +83,9 @@ export function ProgressRing({
 
         {/* Center Text */}
         <div className="absolute inset-0 flex flex-col items-center justify-center">
-          <span className="text-2xl font-bold text-foreground">{displayPercentage}%</span>
+          <span className="text-2xl font-bold text-foreground">
+            {displayPercentage}%
+          </span>
           <span className="text-xs text-muted-foreground">Complete</span>
         </div>
       </div>

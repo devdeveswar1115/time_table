@@ -29,78 +29,155 @@ export const UNITS: Unit[] = [
     id: 1,
     name: "Sets, Fuzzy Sets, Rough Sets",
     topics: [
-      { name: "Basic Concepts", description: "Fundamental definitions and operations" },
-      { name: "Fuzzy Sets", description: "Membership functions and fuzzy operations" },
-      { name: "Rough Sets", description: "Approximation spaces and rough set theory" },
-      { name: "Applications", description: "Real-world applications in AI/ML/DS" },
+      {
+        name: "Basic Concepts",
+        description: "Fundamental definitions and operations",
+      },
+      {
+        name: "Fuzzy Sets",
+        description: "Membership functions and fuzzy operations",
+      },
+      {
+        name: "Rough Sets",
+        description: "Approximation spaces and rough set theory",
+      },
+      {
+        name: "Applications",
+        description: "Real-world applications in AI/ML/DS",
+      },
     ],
     lectureHours: 3,
     tutorialHours: 1,
     color: "#0d9488",
-    learningOutcome: "Sets and their variants (fuzzy, rough) are extensively used in AI/ML/DS. Students are expected to become more knowledgeable.",
+    learningOutcome:
+      "Sets and their variants (fuzzy, rough) are extensively used in AI/ML/DS. Students are expected to become more knowledgeable.",
   },
   {
     id: 2,
     name: "Linear Algebra",
     topics: [
-      { name: "Matrix Fundamentals", description: "Matrix operations and properties" },
-      { name: "Matrix Decomposition", description: "SVD, QR, Cholesky decomposition" },
-      { name: "Dimensionality Reduction", description: "PCA and other reduction techniques" },
+      {
+        name: "Matrix Fundamentals",
+        description: "Matrix operations and properties",
+      },
+      {
+        name: "Matrix Decomposition",
+        description: "SVD, QR, Cholesky decomposition",
+      },
+      {
+        name: "Dimensionality Reduction",
+        description: "PCA and other reduction techniques",
+      },
       { name: "Vector Calculus", description: "Gradients, divergence, curl" },
-      { name: "Backpropagation", description: "Automatic differentiation concepts" },
-      { name: "Vector Spaces", description: "Basis, span, linear independence" },
-      { name: "Numerical Methods", description: "Computational linear algebra" },
+      {
+        name: "Backpropagation",
+        description: "Automatic differentiation concepts",
+      },
+      {
+        name: "Vector Spaces",
+        description: "Basis, span, linear independence",
+      },
+      {
+        name: "Numerical Methods",
+        description: "Computational linear algebra",
+      },
     ],
     lectureHours: 7,
     tutorialHours: 2,
     color: "#4f46e5",
-    learningOutcome: "The student will develop knowledge and concepts about matrix algebra before they apply them in related problems.",
+    learningOutcome:
+      "The student will develop knowledge and concepts about matrix algebra before they apply them in related problems.",
   },
   {
     id: 3,
     name: "Optimization and Search Techniques",
     topics: [
-      { name: "Constrained Optimization", description: "Lagrange multipliers and constraints" },
-      { name: "Linear Programming", description: "Simplex method and LP formulations" },
-      { name: "Convex Optimization", description: "Convex sets and convex functions" },
+      {
+        name: "Constrained Optimization",
+        description: "Lagrange multipliers and constraints",
+      },
+      {
+        name: "Linear Programming",
+        description: "Simplex method and LP formulations",
+      },
+      {
+        name: "Convex Optimization",
+        description: "Convex sets and convex functions",
+      },
       { name: "Fibonacci Search", description: "Unimodal function search" },
-      { name: "Golden Section Search", description: "Optimal search algorithm" },
-      { name: "Simulated Annealing", description: "Metaheuristic optimization approach" },
+      {
+        name: "Golden Section Search",
+        description: "Optimal search algorithm",
+      },
+      {
+        name: "Simulated Annealing",
+        description: "Metaheuristic optimization approach",
+      },
     ],
     lectureHours: 6,
     tutorialHours: 2,
     color: "#d97706",
-    learningOutcome: "Students will learn about optimization and search techniques which are essentially used in dealing with data of high dimension and volume.",
+    learningOutcome:
+      "Students will learn about optimization and search techniques which are essentially used in dealing with data of high dimension and volume.",
   },
   {
     id: 4,
     name: "Number Theory",
     topics: [
-      { name: "Basic Concepts", description: "Divisibility and number properties" },
+      {
+        name: "Basic Concepts",
+        description: "Divisibility and number properties",
+      },
       { name: "Primes", description: "Prime numbers and primality testing" },
-      { name: "Linear Residues", description: "Modular arithmetic and congruences" },
-      { name: "Quadratic Residues", description: "Quadratic congruences and properties" },
-      { name: "Cryptographic Applications", description: "Number theory in security" },
+      {
+        name: "Linear Residues",
+        description: "Modular arithmetic and congruences",
+      },
+      {
+        name: "Quadratic Residues",
+        description: "Quadratic congruences and properties",
+      },
+      {
+        name: "Cryptographic Applications",
+        description: "Number theory in security",
+      },
     ],
     lectureHours: 7,
     tutorialHours: 2,
     color: "#e11d48",
-    learningOutcome: "Students will develop concepts before they apply them in the field of cryptography to enhance security essentially urgent in the public domain.",
+    learningOutcome:
+      "Students will develop concepts before they apply them in the field of cryptography to enhance security essentially urgent in the public domain.",
   },
   {
     id: 5,
     name: "Probability and Statistics",
     topics: [
-      { name: "Probability Distributions", description: "Discrete and continuous distributions" },
-      { name: "Density Estimation", description: "Kernel density estimation methods" },
-      { name: "Gaussian Mixture Models", description: "GMM theory and applications" },
-      { name: "Regression Techniques", description: "Linear and non-linear regression" },
-      { name: "Statistical Analysis", description: "Hypothesis testing and inference" },
+      {
+        name: "Probability Distributions",
+        description: "Discrete and continuous distributions",
+      },
+      {
+        name: "Density Estimation",
+        description: "Kernel density estimation methods",
+      },
+      {
+        name: "Gaussian Mixture Models",
+        description: "GMM theory and applications",
+      },
+      {
+        name: "Regression Techniques",
+        description: "Linear and non-linear regression",
+      },
+      {
+        name: "Statistical Analysis",
+        description: "Hypothesis testing and inference",
+      },
     ],
     lectureHours: 5,
     tutorialHours: 2,
     color: "#06b6d4",
-    learningOutcome: "Students will develop skill in these tools and techniques and will become more comfortable in the fields where handling large data set or samples statistically.",
+    learningOutcome:
+      "Students will develop skill in these tools and techniques and will become more comfortable in the fields where handling large data set or samples statistically.",
   },
   {
     id: 7,
@@ -108,59 +185,108 @@ export const UNITS: Unit[] = [
     topics: [
       { name: "Fourier Transform", description: "Frequency domain analysis" },
       { name: "Wavelet Transform", description: "Time-frequency analysis" },
-      { name: "Multiresolution Decomposition", description: "Hierarchical signal analysis" },
-      { name: "Image Processing", description: "Image transforms and filtering" },
+      {
+        name: "Multiresolution Decomposition",
+        description: "Hierarchical signal analysis",
+      },
+      {
+        name: "Image Processing",
+        description: "Image transforms and filtering",
+      },
       { name: "Spectral Analysis", description: "Spectral domain techniques" },
     ],
     lectureHours: 3,
     tutorialHours: 1,
     color: "#7c3aed",
-    learningOutcome: "These topics will help the students to deal with data in the form of signals and analyze them in both real and spectral domain with specified precision.",
+    learningOutcome:
+      "These topics will help the students to deal with data in the form of signals and analyze them in both real and spectral domain with specified precision.",
   },
   {
     id: 8,
     name: "Special Functions",
     topics: [
       { name: "Beta Function", description: "Definition and properties" },
-      { name: "Error Function", description: "Error function and complementary error function" },
-      { name: "Hypergeometric Functions", description: "Generalized hypergeometric series" },
-      { name: "Bessel Functions", description: "Cylindrical harmonics and applications" },
-      { name: "Legendre Functions", description: "Spherical harmonics and orthogonal polynomials" },
-      { name: "Applications", description: "Security, cryptography, computer vision" },
+      {
+        name: "Error Function",
+        description: "Error function and complementary error function",
+      },
+      {
+        name: "Hypergeometric Functions",
+        description: "Generalized hypergeometric series",
+      },
+      {
+        name: "Bessel Functions",
+        description: "Cylindrical harmonics and applications",
+      },
+      {
+        name: "Legendre Functions",
+        description: "Spherical harmonics and orthogonal polynomials",
+      },
+      {
+        name: "Applications",
+        description: "Security, cryptography, computer vision",
+      },
     ],
     lectureHours: 4,
     tutorialHours: 2,
     color: "#f97316",
-    learningOutcome: "Special functions have applications in various field like security, cryptography, computer vision etc. The students will be able to deal with related problems with more confidence.",
+    learningOutcome:
+      "Special functions have applications in various field like security, cryptography, computer vision etc. The students will be able to deal with related problems with more confidence.",
   },
   {
     id: 9,
     name: "Interpolation and Numerical Methods",
     topics: [
-      { name: "Interpolation Techniques", description: "Lagrange, Newton, spline interpolation" },
-      { name: "Numerical Differentiation", description: "Finite difference methods" },
-      { name: "Numerical Integration", description: "Quadrature rules and methods" },
+      {
+        name: "Interpolation Techniques",
+        description: "Lagrange, Newton, spline interpolation",
+      },
+      {
+        name: "Numerical Differentiation",
+        description: "Finite difference methods",
+      },
+      {
+        name: "Numerical Integration",
+        description: "Quadrature rules and methods",
+      },
       { name: "Error Analysis", description: "Truncation and rounding errors" },
     ],
     lectureHours: 4,
     tutorialHours: 2,
     color: "#10b981",
-    learningOutcome: "Numerical techniques help solve problems efficiently from the programming perspective and the students will learn them.",
+    learningOutcome:
+      "Numerical techniques help solve problems efficiently from the programming perspective and the students will learn them.",
   },
   {
     id: 10,
     name: "Programming",
     topics: [
-      { name: "Python Fundamentals", description: "Syntax, data structures, libraries" },
-      { name: "Problem Solving", description: "Algorithm design and implementation" },
-      { name: "MATLAB/Octave", description: "Scientific computing and visualization" },
-      { name: "C/C++ Implementation", description: "High-performance computing" },
-      { name: "Implementation Projects", description: "Applying learned concepts in code" },
+      {
+        name: "Python Fundamentals",
+        description: "Syntax, data structures, libraries",
+      },
+      {
+        name: "Problem Solving",
+        description: "Algorithm design and implementation",
+      },
+      {
+        name: "MATLAB/Octave",
+        description: "Scientific computing and visualization",
+      },
+      {
+        name: "C/C++ Implementation",
+        description: "High-performance computing",
+      },
+      {
+        name: "Implementation Projects",
+        description: "Applying learned concepts in code",
+      },
     ],
     lectureHours: 3,
     tutorialHours: 0,
     color: "#0ea5e9",
-    learningOutcome: "The students will learn about programming. They will be able to implement the methods they learn in all other modules.",
+    learningOutcome:
+      "The students will learn about programming. They will be able to implement the methods they learn in all other modules.",
   },
 ];
 
@@ -338,7 +464,12 @@ export const TIMETABLE: DaySchedule[] = [
     day: 19,
     date: "Day 19",
     units: [7, 8, 9, 10],
-    topics: ["Signal Transforms", "Special Functions", "Interpolation", "Programming Implementation"],
+    topics: [
+      "Signal Transforms",
+      "Special Functions",
+      "Interpolation",
+      "Programming Implementation",
+    ],
     lectureHours: 2,
     tutorialHours: 1,
     completed: false,
@@ -347,13 +478,22 @@ export const TIMETABLE: DaySchedule[] = [
     day: 20,
     date: "Day 20",
     units: [7, 8, 9, 10],
-    topics: ["Review and Comprehensive Assessment", "Final Project Implementation"],
+    topics: [
+      "Review and Comprehensive Assessment",
+      "Final Project Implementation",
+    ],
     lectureHours: 2,
     tutorialHours: 1,
     completed: false,
   },
 ];
 
-export const TOTAL_LECTURE_HOURS = TIMETABLE.reduce((sum, day) => sum + day.lectureHours, 0);
-export const TOTAL_TUTORIAL_HOURS = TIMETABLE.reduce((sum, day) => sum + day.tutorialHours, 0);
+export const TOTAL_LECTURE_HOURS = TIMETABLE.reduce(
+  (sum, day) => sum + day.lectureHours,
+  0
+);
+export const TOTAL_TUTORIAL_HOURS = TIMETABLE.reduce(
+  (sum, day) => sum + day.tutorialHours,
+  0
+);
 export const TOTAL_HOURS = TOTAL_LECTURE_HOURS + TOTAL_TUTORIAL_HOURS;

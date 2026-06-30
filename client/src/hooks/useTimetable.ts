@@ -1,5 +1,5 @@
-import { useState, useEffect } from 'react';
-import { DaySchedule, TIMETABLE } from '@/lib/timetableData';
+import { useState, useEffect } from "react";
+import { DaySchedule, TIMETABLE } from "@/lib/timetableData";
 
 export function useTimetable() {
   const [schedule, setSchedule] = useState<DaySchedule[]>([]);
@@ -7,13 +7,13 @@ export function useTimetable() {
 
   // Initialize from localStorage
   useEffect(() => {
-    const saved = localStorage.getItem('ncsc502_completed_days');
+    const saved = localStorage.getItem("ncsc502_completed_days");
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
         setCompletedDays(parsed);
       } catch (e) {
-        console.error('Failed to parse saved progress:', e);
+        console.error("Failed to parse saved progress:", e);
       }
     }
     setSchedule(TIMETABLE);
@@ -22,14 +22,17 @@ export function useTimetable() {
   // Save to localStorage whenever completedDays changes
   useEffect(() => {
     if (completedDays.length > 0 || schedule.length > 0) {
-      localStorage.setItem('ncsc502_completed_days', JSON.stringify(completedDays));
+      localStorage.setItem(
+        "ncsc502_completed_days",
+        JSON.stringify(completedDays)
+      );
     }
   }, [completedDays]);
 
   const toggleDayCompletion = (dayNumber: number) => {
-    setCompletedDays((prev) => {
+    setCompletedDays(prev => {
       if (prev.includes(dayNumber)) {
-        return prev.filter((d) => d !== dayNumber);
+        return prev.filter(d => d !== dayNumber);
       } else {
         return [...prev, dayNumber];
       }
@@ -37,12 +40,12 @@ export function useTimetable() {
   };
 
   const markAllComplete = () => {
-    setCompletedDays(schedule.map((day) => day.day));
+    setCompletedDays(schedule.map(day => day.day));
   };
 
   const resetProgress = () => {
     setCompletedDays([]);
-    localStorage.removeItem('ncsc502_completed_days');
+    localStorage.removeItem("ncsc502_completed_days");
   };
 
   const getProgressPercentage = () => {

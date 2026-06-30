@@ -1,7 +1,7 @@
-import { useState } from 'react';
-import { ChevronDown, CheckCircle2, Circle } from 'lucide-react';
-import { DaySchedule, UNITS } from '@/lib/timetableData';
-import { cn } from '@/lib/utils';
+import { useState } from "react";
+import { ChevronDown, CheckCircle2, Circle } from "lucide-react";
+import { DaySchedule, UNITS } from "@/lib/timetableData";
+import { cn } from "@/lib/utils";
 
 interface DayCardProps {
   day: DaySchedule;
@@ -12,14 +12,14 @@ interface DayCardProps {
 export function DayCard({ day, isCompleted, onToggleComplete }: DayCardProps) {
   const [isExpanded, setIsExpanded] = useState(false);
 
-  const unitNames = day.units.map((unitId) => {
-    const unit = UNITS.find((u) => u.id === unitId);
+  const unitNames = day.units.map(unitId => {
+    const unit = UNITS.find(u => u.id === unitId);
     return unit?.name || `Unit ${unitId}`;
   });
 
-  const unitColors = day.units.map((unitId) => {
-    const unit = UNITS.find((u) => u.id === unitId);
-    return unit?.color || '#6b7280';
+  const unitColors = day.units.map(unitId => {
+    const unit = UNITS.find(u => u.id === unitId);
+    return unit?.color || "#6b7280";
   });
 
   const totalHours = day.lectureHours + day.tutorialHours;
@@ -27,10 +27,10 @@ export function DayCard({ day, isCompleted, onToggleComplete }: DayCardProps) {
   return (
     <div
       className={cn(
-        'rounded-lg border transition-all duration-300',
+        "rounded-lg border transition-all duration-300",
         isCompleted
-          ? 'border-green-200 bg-green-50 shadow-sm'
-          : 'border-border bg-card hover:shadow-lg hover:border-primary/30'
+          ? "border-green-200 bg-green-50 shadow-sm"
+          : "border-border bg-card hover:shadow-lg hover:border-primary/30"
       )}
     >
       {/* Header */}
@@ -41,7 +41,7 @@ export function DayCard({ day, isCompleted, onToggleComplete }: DayCardProps) {
         <div className="flex items-center gap-4 flex-1 text-left">
           {/* Completion Checkbox */}
           <button
-            onClick={(e) => {
+            onClick={e => {
               e.stopPropagation();
               onToggleComplete(day.day);
             }}
@@ -57,7 +57,9 @@ export function DayCard({ day, isCompleted, onToggleComplete }: DayCardProps) {
           {/* Day Info */}
           <div className="flex-1">
             <div className="flex items-center gap-3 mb-2">
-              <h3 className="font-semibold text-lg text-foreground">{day.date}</h3>
+              <h3 className="font-semibold text-lg text-foreground">
+                {day.date}
+              </h3>
               <span className="text-sm font-medium text-muted-foreground">
                 {totalHours}h total
               </span>
@@ -73,9 +75,9 @@ export function DayCard({ day, isCompleted, onToggleComplete }: DayCardProps) {
                 >
                   <span
                     className="w-2 h-2 rounded-full"
-                    style={{ backgroundColor: 'rgba(255,255,255,0.7)' }}
+                    style={{ backgroundColor: "rgba(255,255,255,0.7)" }}
                   ></span>
-                  {name.split(',')[0]}
+                  {name.split(",")[0]}
                 </span>
               ))}
             </div>
@@ -85,8 +87,8 @@ export function DayCard({ day, isCompleted, onToggleComplete }: DayCardProps) {
         {/* Expand Icon */}
         <ChevronDown
           className={cn(
-            'w-5 h-5 text-muted-foreground transition-transform duration-200',
-            isExpanded && 'rotate-180'
+            "w-5 h-5 text-muted-foreground transition-transform duration-200",
+            isExpanded && "rotate-180"
           )}
         />
       </button>
@@ -96,12 +98,16 @@ export function DayCard({ day, isCompleted, onToggleComplete }: DayCardProps) {
         <div className="border-t border-border px-6 py-5 bg-muted/20 space-y-4 animate-in fade-in duration-200">
           {/* Topics */}
           <div>
-            <h4 className="text-sm font-semibold text-foreground mb-3 uppercase tracking-wide text-primary/80">Topics to Cover</h4>
+            <h4 className="text-sm font-semibold text-foreground mb-3 uppercase tracking-wide text-primary/80">
+              Topics to Cover
+            </h4>
             <ul className="space-y-2">
               {day.topics.map((topic, idx) => (
                 <li key={idx} className="flex items-start gap-3">
                   <span className="text-primary font-bold text-sm mt-1">•</span>
-                  <span className="text-sm text-foreground leading-relaxed">{topic}</span>
+                  <span className="text-sm text-foreground leading-relaxed">
+                    {topic}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -110,19 +116,29 @@ export function DayCard({ day, isCompleted, onToggleComplete }: DayCardProps) {
           {/* Time Allocation */}
           <div className="grid grid-cols-2 gap-4 pt-4 border-t border-border/50">
             <div>
-              <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">Lecture Hours</p>
-              <p className="text-lg font-semibold text-foreground mt-1">{day.lectureHours}h</p>
+              <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
+                Lecture Hours
+              </p>
+              <p className="text-lg font-semibold text-foreground mt-1">
+                {day.lectureHours}h
+              </p>
             </div>
             <div>
-              <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">Tutorial Hours</p>
-              <p className="text-lg font-semibold text-foreground mt-1">{day.tutorialHours}h</p>
+              <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
+                Tutorial Hours
+              </p>
+              <p className="text-lg font-semibold text-foreground mt-1">
+                {day.tutorialHours}h
+              </p>
             </div>
           </div>
 
           {/* Notes */}
           {day.notes && (
             <div className="p-4 bg-background rounded-lg border border-border/50">
-              <p className="text-sm text-foreground leading-relaxed">{day.notes}</p>
+              <p className="text-sm text-foreground leading-relaxed">
+                {day.notes}
+              </p>
             </div>
           )}
         </div>

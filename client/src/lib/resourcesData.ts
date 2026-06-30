@@ -1,12 +1,12 @@
 export interface Resource {
   id: string;
   title: string;
-  type: 'video' | 'textbook' | 'paper' | 'tutorial' | 'course';
+  type: "video" | "textbook" | "paper" | "tutorial" | "course";
   url: string;
   author?: string;
   source?: string;
   description?: string;
-  difficulty?: 'beginner' | 'intermediate' | 'advanced';
+  difficulty?: "beginner" | "intermediate" | "advanced";
 }
 
 export interface UnitResources {
@@ -28,7 +28,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "MIT OpenCourseWare",
         author: "MIT",
         description: "Introduction to set theory and proof writing techniques",
-        difficulty: "beginner"
+        difficulty: "beginner",
       },
       {
         id: "1-video-2",
@@ -37,8 +37,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.youtube.com/watch?v=Akfpqph-YTI",
         source: "YouTube",
         author: "Prof. Dr. Cornelis (Ghent University)",
-        description: "Practical applications of fuzzy and rough sets in machine learning",
-        difficulty: "advanced"
+        description:
+          "Practical applications of fuzzy and rough sets in machine learning",
+        difficulty: "advanced",
       },
       {
         id: "1-video-3",
@@ -46,8 +47,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "video",
         url: "https://www.youtube.com/watch?v=_CmOvYgRQck",
         source: "YouTube",
-        description: "Comprehensive overview combining fuzzy sets and rough sets principles",
-        difficulty: "intermediate"
+        description:
+          "Comprehensive overview combining fuzzy sets and rough sets principles",
+        difficulty: "intermediate",
       },
       {
         id: "1-textbook-1",
@@ -56,8 +58,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.springer.com/gp/book/9783642016561",
         author: "H.-J. Zimmermann",
         source: "Springer",
-        description: "Foundational textbook on fuzzy set theory and applications",
-        difficulty: "intermediate"
+        description:
+          "Foundational textbook on fuzzy set theory and applications",
+        difficulty: "intermediate",
       },
       {
         id: "1-textbook-2",
@@ -67,7 +70,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         author: "Lech Polkowski",
         source: "Springer",
         description: "Mathematical foundations of rough set theory",
-        difficulty: "advanced"
+        difficulty: "advanced",
       },
       {
         id: "1-course-1",
@@ -76,9 +79,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.classcentral.com/subject/fuzzy-logic",
         source: "Class Central",
         description: "Curated list of fuzzy logic and rough sets courses",
-        difficulty: "beginner"
-      }
-    ]
+        difficulty: "beginner",
+      },
+    ],
   },
   {
     unitId: 2,
@@ -91,8 +94,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
         source: "MIT OpenCourseWare",
         author: "Gilbert Strang",
-        description: "Comprehensive linear algebra course with full video lectures",
-        difficulty: "beginner"
+        description:
+          "Comprehensive linear algebra course with full video lectures",
+        difficulty: "beginner",
       },
       {
         id: "2-video-2",
@@ -102,7 +106,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "YouTube",
         author: "Gilbert Strang",
         description: "In-depth explanation of SVD and its applications",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "2-video-3",
@@ -111,8 +115,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/resources/singular-values-and-singular-vectors/",
         source: "MIT OpenCourseWare",
         author: "Gilbert Strang",
-        description: "Modern perspective on singular values and matrix decomposition",
-        difficulty: "intermediate"
+        description:
+          "Modern perspective on singular values and matrix decomposition",
+        difficulty: "intermediate",
       },
       {
         id: "2-course-1",
@@ -121,8 +126,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.coursera.org/specializations/mathematics-machine-learning-data-science",
         source: "Coursera",
         author: "Andrew Ng",
-        description: "Linear algebra for machine learning with practical applications",
-        difficulty: "intermediate"
+        description:
+          "Linear algebra for machine learning with practical applications",
+        difficulty: "intermediate",
       },
       {
         id: "2-paper-1",
@@ -130,8 +136,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "paper",
         url: "https://cs229.stanford.edu/section/cs229-linalg.pdf",
         source: "Stanford CS229",
-        description: "Quick reference guide for linear algebra in machine learning",
-        difficulty: "intermediate"
+        description:
+          "Quick reference guide for linear algebra in machine learning",
+        difficulty: "intermediate",
       },
       {
         id: "2-textbook-1",
@@ -141,9 +148,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         author: "Gilbert Strang",
         source: "MIT",
         description: "Comprehensive textbook with applications to data science",
-        difficulty: "beginner"
-      }
-    ]
+        difficulty: "beginner",
+      },
+    ],
   },
   {
     unitId: 3,
@@ -156,7 +163,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://ocw.mit.edu/courses/6-079-introduction-to-convex-optimization-fall-2009/",
         source: "MIT OpenCourseWare",
         description: "Fundamental course on convex optimization",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "3-video-2",
@@ -165,8 +172,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://ocw.mit.edu/courses/6-253-convex-analysis-and-optimization-spring-2012/",
         source: "MIT OpenCourseWare",
         author: "Dimitri Bertsekas",
-        description: "Advanced course on convexity, duality, and optimization algorithms",
-        difficulty: "advanced"
+        description:
+          "Advanced course on convexity, duality, and optimization algorithms",
+        difficulty: "advanced",
       },
       {
         id: "3-video-3",
@@ -176,7 +184,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "YouTube",
         author: "Stephen Boyd",
         description: "Complete lecture series on convex optimization",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "3-video-4",
@@ -185,8 +193,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.youtube.com/watch?v=McLq1hEq3UY",
         source: "YouTube",
         author: "Stephen Boyd",
-        description: "Introduction to convex optimization with practical applications",
-        difficulty: "beginner"
+        description:
+          "Introduction to convex optimization with practical applications",
+        difficulty: "beginner",
       },
       {
         id: "3-textbook-1",
@@ -196,7 +205,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         author: "Stephen Boyd and Lieven Vandenberghe",
         source: "Stanford",
         description: "Definitive textbook on convex optimization",
-        difficulty: "advanced"
+        difficulty: "advanced",
       },
       {
         id: "3-course-1",
@@ -205,10 +214,11 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.coursera.org/specializations/deep-learning",
         source: "Coursera",
         author: "Andrew Ng",
-        description: "Optimization algorithms for machine learning and deep learning",
-        difficulty: "intermediate"
-      }
-    ]
+        description:
+          "Optimization algorithms for machine learning and deep learning",
+        difficulty: "intermediate",
+      },
+    ],
   },
   {
     unitId: 4,
@@ -221,8 +231,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/lecture-4-number-theory-i/",
         source: "MIT OpenCourseWare",
         author: "Marten van Dijk",
-        description: "Basics of number theory with state machines and algorithms",
-        difficulty: "beginner"
+        description:
+          "Basics of number theory with state machines and algorithms",
+        difficulty: "beginner",
       },
       {
         id: "4-video-2",
@@ -232,7 +243,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "MIT OpenCourseWare",
         author: "Marten van Dijk",
         description: "Encryption, decryption, and modular arithmetic",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "4-video-3",
@@ -241,7 +252,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.youtube.com/watch?v=hRDOmMEZtPo",
         source: "YouTube",
         description: "Cryptography applications of number theory",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "4-course-1",
@@ -249,8 +260,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "course",
         url: "https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/",
         source: "MIT OpenCourseWare",
-        description: "Graduate-level course in algebraic and analytic number theory",
-        difficulty: "advanced"
+        description:
+          "Graduate-level course in algebraic and analytic number theory",
+        difficulty: "advanced",
       },
       {
         id: "4-course-2",
@@ -259,8 +271,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.coursera.org/learn/number-theory-cryptography",
         source: "Coursera",
         author: "UC San Diego",
-        description: "Number theory fundamentals with cryptographic applications",
-        difficulty: "beginner"
+        description:
+          "Number theory fundamentals with cryptographic applications",
+        difficulty: "beginner",
       },
       {
         id: "4-textbook-1",
@@ -270,9 +283,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         author: "Martin Erickson and Anthony Vazzana",
         source: "Amazon",
         description: "Comprehensive introduction to number theory",
-        difficulty: "intermediate"
-      }
-    ]
+        difficulty: "intermediate",
+      },
+    ],
   },
   {
     unitId: 5,
@@ -285,7 +298,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
         source: "MIT OpenCourseWare",
         description: "Elementary introduction to probability and statistics",
-        difficulty: "beginner"
+        difficulty: "beginner",
       },
       {
         id: "5-video-2",
@@ -294,7 +307,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.youtube.com/playlist?list=PLUl4u3cNGP60hI9ATjSFgLZpbNJ7myAg6",
         source: "YouTube",
         description: "Complete probability course with video lectures",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "5-video-3",
@@ -303,8 +316,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg",
         source: "YouTube",
         author: "Chris Piech",
-        description: "Probability fundamentals for computer science applications",
-        difficulty: "intermediate"
+        description:
+          "Probability fundamentals for computer science applications",
+        difficulty: "intermediate",
       },
       {
         id: "5-course-1",
@@ -314,7 +328,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "Coursera",
         author: "Andrew Ng",
         description: "Probability and statistics for machine learning",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "5-textbook-1",
@@ -324,19 +338,20 @@ export const UNIT_RESOURCES: UnitResources[] = [
         author: "Chris Piech",
         source: "Stanford",
         description: "Probability theory with computer science applications",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "5-textbook-2",
-        title: "Probability, Statistics, and Queuing Theory with Computer Science Applications",
+        title:
+          "Probability, Statistics, and Queuing Theory with Computer Science Applications",
         type: "textbook",
         url: "https://www.amazon.com/Probability-Statistics-Queuing-Computer-Applications/dp/0120644703",
         author: "Arnold O Allen",
         source: "Academic Press",
         description: "Comprehensive reference for probability and statistics",
-        difficulty: "advanced"
-      }
-    ]
+        difficulty: "advanced",
+      },
+    ],
   },
   {
     unitId: 7,
@@ -350,7 +365,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "MIT OpenCourseWare",
         author: "Alan V. Oppenheim",
         description: "Introduction to analog and digital signal processing",
-        difficulty: "beginner"
+        difficulty: "beginner",
       },
       {
         id: "7-video-2",
@@ -360,7 +375,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "MIT OpenCourseWare",
         author: "Dennis Freeman",
         description: "Fourier transform concepts and applications",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "7-video-3",
@@ -369,8 +384,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://see.stanford.edu/Course/EE261",
         source: "Stanford Online",
         author: "Brad Osgood",
-        description: "Comprehensive course on Fourier transform theory and applications",
-        difficulty: "intermediate"
+        description:
+          "Comprehensive course on Fourier transform theory and applications",
+        difficulty: "intermediate",
       },
       {
         id: "7-video-4",
@@ -378,20 +394,22 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "video",
         url: "https://www.youtube.com/playlist?list=PLXOYj6DUOGrpVb7_cCB1pZuGH4BFlp61B",
         source: "YouTube",
-        description: "Complete DSP course covering Fourier analysis and transforms",
-        difficulty: "intermediate"
+        description:
+          "Complete DSP course covering Fourier analysis and transforms",
+        difficulty: "intermediate",
       },
       {
         id: "7-paper-1",
-        title: "EE 261 Lecture Notes: The Fourier Transform and its Applications",
+        title:
+          "EE 261 Lecture Notes: The Fourier Transform and its Applications",
         type: "paper",
         url: "https://see.stanford.edu/materials/lsoftaee261/book-fall-07.pdf",
         source: "Stanford",
         author: "Brad Osgood",
         description: "Comprehensive lecture notes on Fourier transforms",
-        difficulty: "intermediate"
-      }
-    ]
+        difficulty: "intermediate",
+      },
+    ],
   },
   {
     unitId: 8,
@@ -403,8 +421,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "video",
         url: "https://www.youtube.com/watch?v=U1TBfopR0rk",
         source: "YouTube",
-        description: "Comprehensive tutorial on Bessel functions and applications",
-        difficulty: "advanced"
+        description:
+          "Comprehensive tutorial on Bessel functions and applications",
+        difficulty: "advanced",
       },
       {
         id: "8-textbook-1",
@@ -414,7 +433,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         author: "W.W. Bell",
         source: "Courier Corporation",
         description: "Comprehensive reference for special functions",
-        difficulty: "advanced"
+        difficulty: "advanced",
       },
       {
         id: "8-tutorial-1",
@@ -422,8 +441,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "tutorial",
         url: "https://math.libretexts.org/Bookshelves/Differential_Equations/A_Second_Course_in_Ordinary_Differential_Equations%3A_Dynamical_Systems_and_Boundary_Value_Problems_(Herman)/07%3A_Special_Functions",
         source: "LibreTexts",
-        description: "Interactive tutorial on Legendre, Hermite, and Bessel functions",
-        difficulty: "intermediate"
+        description:
+          "Interactive tutorial on Legendre, Hermite, and Bessel functions",
+        difficulty: "intermediate",
       },
       {
         id: "8-paper-1",
@@ -431,10 +451,11 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "paper",
         url: "https://www.et.byu.edu/~vps/ET502WWW/NOTES/CH5.pdf",
         source: "BYU",
-        description: "Engineering applications of Bessel and Legendre functions",
-        difficulty: "advanced"
-      }
-    ]
+        description:
+          "Engineering applications of Bessel and Legendre functions",
+        difficulty: "advanced",
+      },
+    ],
   },
   {
     unitId: 9,
@@ -446,8 +467,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "video",
         url: "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/",
         source: "MIT OpenCourseWare",
-        description: "Comprehensive course on numerical methods and interpolation",
-        difficulty: "intermediate"
+        description:
+          "Comprehensive course on numerical methods and interpolation",
+        difficulty: "intermediate",
       },
       {
         id: "9-video-2",
@@ -456,7 +478,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.youtube.com/watch?v=RpxoN9-i7Jc",
         source: "YouTube",
         description: "Detailed explanation of interpolation techniques",
-        difficulty: "beginner"
+        difficulty: "beginner",
       },
       {
         id: "9-video-3",
@@ -464,8 +486,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         type: "video",
         url: "https://www.youtube.com/watch?v=jvuBnc8C6Js",
         source: "YouTube",
-        description: "Complete numerical methods course with practical examples",
-        difficulty: "beginner"
+        description:
+          "Complete numerical methods course with practical examples",
+        difficulty: "beginner",
       },
       {
         id: "9-paper-1",
@@ -474,7 +497,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/fd3b0e48e1babfcc36db7c012078318d_MIT18_330S12_Chapter3.pdf",
         source: "MIT",
         description: "Lecture notes on interpolation methods",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "9-textbook-1",
@@ -484,9 +507,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         author: "J B Scarborough",
         source: "Amazon",
         description: "Classic textbook on numerical analysis",
-        difficulty: "advanced"
-      }
-    ]
+        difficulty: "advanced",
+      },
+    ],
   },
   {
     unitId: 10,
@@ -500,7 +523,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "MIT OpenCourseWare",
         author: "Ana Bell",
         description: "Introduction to Python programming with applications",
-        difficulty: "beginner"
+        difficulty: "beginner",
       },
       {
         id: "10-video-2",
@@ -510,7 +533,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         source: "MIT OpenCourseWare",
         author: "Ana Bell",
         description: "Modern Python programming course with latest techniques",
-        difficulty: "beginner"
+        difficulty: "beginner",
       },
       {
         id: "10-course-1",
@@ -519,8 +542,9 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.coursera.org/specializations/data-science-python",
         source: "Coursera",
         author: "University of Michigan",
-        description: "Python for data science and machine learning applications",
-        difficulty: "intermediate"
+        description:
+          "Python for data science and machine learning applications",
+        difficulty: "intermediate",
       },
       {
         id: "10-tutorial-1",
@@ -529,7 +553,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://sebastianraschka.com/blog/2020/numpy-intro.html",
         source: "Sebastian Raschka",
         description: "NumPy and Matplotlib for scientific computing",
-        difficulty: "intermediate"
+        difficulty: "intermediate",
       },
       {
         id: "10-tutorial-2",
@@ -538,7 +562,7 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.youtube.com/watch?v=ZB7BZMhfPgk",
         source: "YouTube",
         description: "NumPy tutorial for numerical computing",
-        difficulty: "beginner"
+        difficulty: "beginner",
       },
       {
         id: "10-textbook-1",
@@ -547,21 +571,21 @@ export const UNIT_RESOURCES: UnitResources[] = [
         url: "https://www.amazon.com/Scientific-Computing-Python-Mastering-Numpy/dp/1964899044",
         source: "Amazon",
         description: "Comprehensive guide to scientific computing with Python",
-        difficulty: "intermediate"
-      }
-    ]
-  }
+        difficulty: "intermediate",
+      },
+    ],
+  },
 ];
 
 export function getResourcesByUnit(unitId: number): Resource[] {
-  const unitResources = UNIT_RESOURCES.find((ur) => ur.unitId === unitId);
+  const unitResources = UNIT_RESOURCES.find(ur => ur.unitId === unitId);
   return unitResources?.resources || [];
 }
 
 export function getAllResources(): Resource[] {
-  return UNIT_RESOURCES.flatMap((ur) => ur.resources);
+  return UNIT_RESOURCES.flatMap(ur => ur.resources);
 }
 
-export function getResourcesByType(type: Resource['type']): Resource[] {
-  return getAllResources().filter((r) => r.type === type);
+export function getResourcesByType(type: Resource["type"]): Resource[] {
+  return getAllResources().filter(r => r.type === type);
 }
