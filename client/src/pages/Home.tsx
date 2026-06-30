@@ -6,6 +6,7 @@ import { DayCard } from '@/components/DayCard';
 import { ProgressRing } from '@/components/ProgressRing';
 import { StatsPanel } from '@/components/StatsPanel';
 import { UnitLegend } from '@/components/UnitLegend';
+import { ResourcesModal } from '@/components/ResourcesModal';
 import { useTimetable } from '@/hooks/useTimetable';
 import { UNITS } from '@/lib/timetableData';
 
@@ -13,6 +14,7 @@ export default function Home() {
   const { schedule, completedDays, toggleDayCompletion, markAllComplete, resetProgress, getProgressPercentage, getRemainingDays, getDayStatus } = useTimetable();
   const [selectedUnit, setSelectedUnit] = useState<number | undefined>();
   const [mounted, setMounted] = useState(false);
+  const [resourcesUnitId, setResourcesUnitId] = useState<number | undefined>();
 
   useEffect(() => {
     setMounted(true);
@@ -153,10 +155,21 @@ export default function Home() {
 
           {/* Right Sidebar - Unit Legend */}
           <div className="lg:col-span-1 sticky top-6 h-fit">
-            <UnitLegend selectedUnit={selectedUnit} onSelectUnit={setSelectedUnit} />
+            <UnitLegend 
+              selectedUnit={selectedUnit} 
+              onSelectUnit={setSelectedUnit}
+              onViewResources={setResourcesUnitId}
+            />
           </div>
         </div>
       </div>
+
+      {/* Resources Modal */}
+      <ResourcesModal 
+        isOpen={resourcesUnitId !== undefined} 
+        onClose={() => setResourcesUnitId(undefined)}
+        unitId={resourcesUnitId}
+      />
     </div>
   );
 }
